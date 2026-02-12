@@ -1,0 +1,143 @@
+html,
+body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+}
+
+main {
+    min-height: 100vh;
+}
+
+#titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    padding: 20px 10px;
+    background-color: black;
+}
+
+#foto {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#h1titulo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    color: #ffffff;
+}
+
+#link {
+    display: flex;
+    gap: 40px;
+}
+
+#link h2 {
+    margin-top: 70px;
+    font-size: 1.2rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#link a {
+    text-decoration: none;
+}
+
+#buscador-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+#input-busqueda,
+#filtro-categoria {
+    max-width: 400px;
+    padding: 12px 20px;
+    border: 2px solid #2c3e50;
+    border-radius: 25px;
+    font-size: 1rem;
+    outline: none;
+}
+
+#input-busqueda:focus,
+#filtro-categoria:focus {
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+#contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding: 40px;
+    justify-items: center;
+}
+
+.practice-card {
+    width: 200px;
+    height: 350px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    color: #333;
+    text-align: center;
+}
+
+.practice-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+.practice-card img {
+    margin-bottom: 10px;
+}
+
+.practice-card p {
+    margin: 6px 0;
+    font-size: 0.85rem;
+}
+
+#paginacion {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#paginacion button {
+    padding: 8px 16px;
+    margin: 0 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+#paginacion button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+.footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0;
+    opacity: 0.8;
+}
